@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b",
-      "source": {
-        "revision": "0e650ff8abe16738ed8f49ef56b720e97443adaa",
-        "path": "README.md",
-        "sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
-        "authors": [
-          "Barnik Bhaumik",
-          "Abhijith S",
-          "Anil Shaji",
-          "Debashis Saha"
-        ],
-        "locator": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
-        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha give Equation D3 and its claimed properties. Codex independently proves them using the ten Fourier frequencies and the rank-one positive-semidefinite summand argument."
-      },
       "reading": {
         "en": {
           "statement": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent.",
@@ -38,7 +23,46 @@
           "title": "对称外积线性相关的十结果极端测量",
           "value": "式 D3 中由十次单位根的零次、一次、二次及五次幂构成的十个归一向量，其各自按五分之二加权的秩一效应形成极端 POVM，而相应加权对称外积线性相关。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The example has exactly ten outcomes, each nonzero. Coordinate powers and the two-fifths effect weight are fixed exactly.",
+        "correspondence": {
+          "conclusion": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent.",
+          "correspondence": "The Hermitian products of the explicit vectors have all ten Fourier frequencies represented by their coordinate differences. Independence of these effects forces the scalar coefficients of any positive-semidefinite midpoint decomposition to be one. The unconjugated products have a missing Fourier frequency and admit an explicit nonzero vanishing combination.",
+          "definitions": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+          "hypotheses": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+          "reviewer": "site-review-77KOMX3DuDCwWQQffycJh-hJc__Qa52RgL_m1W1HaTs",
+          "scope": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
+          "source_statement": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent."
+        },
+        "dependencies": "Mathlib finite-dimensional linear algebra, complex outer products, finite sums, and where applicable roots of unity, Vandermonde matrices and positive semidefinite matrix lemmas.",
+        "domains": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+        "evidence": {
+          "audit_sha256": "38853d013e0be6dd6cbdc9574567898217eb9ec5faa3f40b4e940336c605fc92",
+          "owner_pull_request": 1,
+          "proposal_sha256": "21bb57abb40c3a115872cfc67401e987bb220c3a73f1245fb9fd1770f88b3d89"
+        },
+        "nonvacuity": "The vectors are explicit. Their first coordinate is one half, the norm is one and the resulting effects sum to the identity.",
+        "preparer": "site-publication-0e650ff8abe16738ed8f49ef56b720e97443adaa",
+        "reviewer": "site-review-77KOMX3DuDCwWQQffycJh-hJc__Qa52RgL_m1W1HaTs",
+        "source_sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
+        "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b"
+      },
+      "source": {
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
+        "path": "README.md",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha give Equation D3 and its claimed properties. Codex independently proves them using the ten Fourier frequencies and the rank-one positive-semidefinite summand argument.",
+        "revision": "0e650ff8abe16738ed8f49ef56b720e97443adaa",
+        "sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1"
+      },
+      "state": "ready",
+      "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b"
     }
   }
 }

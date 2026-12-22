@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero-index outcome is the constant vector. Repeated exponent sums are reduced modulo ten and leave only eight distinct characters.",
+      "clause": "vectors",
+      "conclusion": "The vectors have unit norm, the effects are positive and sum to identity, the POVM is extremal, and its symmetric products are dependent.",
+      "definitions": "The ten D3 vectors have common normalization by two, and each Hermitian or symmetric outer product is multiplied by two fifths.",
+      "dependencies": "Orthogonality of the tenth-root characters gives normalization. The exponent differences determine Hermitian independence, and positivity restricts midpoint summands to the same one-dimensional ranges.",
+      "hypotheses": "The root is the specified primitive tenth root. There is no normalization premise beyond the explicit construction of the weighted vectors.",
+      "nonvacuity": "The fixed family exists for the stated root. Each unit vector has four components of modulus one half.",
+      "quantifiers": "The vectors are indexed by the ten residues and have coordinates indexed by the four stated exponents.",
+      "scope_and_credit": "This is the concrete example of equation D3 and its following paragraph. Lemma 1's every-four hypothesis is not imposed on the example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero-index outcome is the constant vector. Repeated exponent sums are reduced modulo ten and leave only eight distinct characters.",
+      "clause": "measurement",
+      "conclusion": "The common Cartesian matrix coefficient is one tenth. Off-diagonal exponent differences sum to zero and diagonal differences sum to ten.",
+      "definitions": "The ten D3 vectors have common normalization by two, and each Hermitian or symmetric outer product is multiplied by two fifths.",
+      "dependencies": "Orthogonality of the tenth-root characters gives normalization. The exponent differences determine Hermitian independence, and positivity restricts midpoint summands to the same one-dimensional ranges.",
+      "hypotheses": "The root is the specified primitive tenth root. There is no normalization premise beyond the explicit construction of the weighted vectors.",
+      "nonvacuity": "The fixed family exists for the stated root. Each unit vector has four components of modulus one half.",
+      "quantifiers": "The vectors are indexed by the ten residues and have coordinates indexed by the four stated exponents.",
+      "scope_and_credit": "This is the concrete example of equation D3 and its following paragraph. Lemma 1's every-four hypothesis is not imposed on the example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero-index outcome is the constant vector. Repeated exponent sums are reduced modulo ten and leave only eight distinct characters.",
+      "clause": "extremal",
+      "conclusion": "A midpoint representation forces each positive summand to be a scalar multiple of the corresponding rank-one effect. Their measurement sums then determine every scalar by linear independence.",
+      "definitions": "The ten D3 vectors have common normalization by two, and each Hermitian or symmetric outer product is multiplied by two fifths.",
+      "dependencies": "Orthogonality of the tenth-root characters gives normalization. The exponent differences determine Hermitian independence, and positivity restricts midpoint summands to the same one-dimensional ranges.",
+      "hypotheses": "The root is the specified primitive tenth root. There is no normalization premise beyond the explicit construction of the weighted vectors.",
+      "nonvacuity": "The fixed family exists for the stated root. Each unit vector has four components of modulus one half.",
+      "quantifiers": "The vectors are indexed by the ten residues and have coordinates indexed by the four stated exponents.",
+      "scope_and_credit": "This is the concrete example of equation D3 and its following paragraph. Lemma 1's every-four hypothesis is not imposed on the example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero-index outcome is the constant vector. Repeated exponent sums are reduced modulo ten and leave only eight distinct characters.",
+      "clause": "dependence",
+      "conclusion": "The sums of zero, one, two and five modulo ten give only residues zero through seven, so ten symmetric products are linearly dependent.",
+      "definitions": "The ten D3 vectors have common normalization by two, and each Hermitian or symmetric outer product is multiplied by two fifths.",
+      "dependencies": "Orthogonality of the tenth-root characters gives normalization. The exponent differences determine Hermitian independence, and positivity restricts midpoint summands to the same one-dimensional ranges.",
+      "hypotheses": "The root is the specified primitive tenth root. There is no normalization premise beyond the explicit construction of the weighted vectors.",
+      "nonvacuity": "The fixed family exists for the stated root. Each unit vector has four components of modulus one half.",
+      "quantifiers": "The vectors are indexed by the ten residues and have coordinates indexed by the four stated exponents.",
+      "scope_and_credit": "This is the concrete example of equation D3 and its following paragraph. Lemma 1's every-four hypothesis is not imposed on the example.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "21bb57abb40c3a115872cfc67401e987bb220c3a73f1245fb9fd1770f88b3d89",
+  "repository": "lean4human/L4H-20261222-071919-9A28-TenOutcomeExtremalPOVMSymmetricDependence",
+  "reviewer_operation": "site-review-77KOMX3DuDCwWQQffycJh-hJc__Qa52RgL_m1W1HaTs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four clauses cover the explicitly normalized state vectors, the positive-semidefinite identity sum, midpoint extremality and dependence. The D3 scalings and root are checked against the displayed equation.",
+  "source_digest": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
+  "target_id": "proposition"
+}

@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "normalised states",
+      "id": "vectors",
+      "lean_fragment": "def tenVector",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "elements sum up to",
+      "id": "measurement",
+      "lean_fragment": "tenMeasurement tenEffect",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is extremal",
+      "id": "extremal",
+      "lean_fragment": "tenExtremal tenEffect",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not linearly independent",
+      "id": "dependence",
+      "lean_fragment": "¬ LinearIndependent ℂ tenSymmetric",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-0e650ff8abe16738ed8f49ef56b720e97443adaa",
+  "reading": {
+    "en": {
+      "contribution": "The Hermitian products of the explicit vectors have all ten Fourier frequencies represented by their coordinate differences. Independence of these effects forces the scalar coefficients of any positive-semidefinite midpoint decomposition to be one. The unconjugated products have a missing Fourier frequency and admit an explicit nonzero vanishing combination.",
+      "credit": "Bhaumik, Abhijith, Shaji and Saha give Equation D3 and its claimed properties. Codex independently proves them using the ten Fourier frequencies and the rank-one positive-semidefinite summand argument.",
+      "motivation": "The original source gives a concrete example and states its properties. The independent Lean proof verifies the complete Fourier calculation, actual positive-semidefinite measurement normalization, the convex midpoint extremality condition and the symmetric-product dependence.",
+      "statement": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent.",
+      "title": "An extremal ten-outcome measurement with dependent symmetric outer products"
+    },
+    "zh": {
+      "contribution": "十次单位根取式 D3 中的显式复指数。每个向量除以二归一化，每个效应乘以五分之二。极端性以半正定且和为单位矩阵的测量族凸集中的中点条件表达。",
+      "credit": "保留原文作者的结论归属及本次独立 Lean 证明分工。",
+      "motivation": "式 D3 中由十次单位根的零次、一次、二次及五次幂构成的十个归一向量，其各自按五分之二加权的秩一效应形成极端 POVM，而相应加权对称外积线性相关。",
+      "statement": "式 D3 中由十次单位根的零次、一次、二次及五次幂构成的十个归一向量，其各自按五分之二加权的秩一效应形成极端 POVM，而相应加权对称外积线性相关。",
+      "title": "对称外积线性相关的十结果极端测量"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-071919-9A28-TenOutcomeExtremalPOVMSymmetricDependence",
+  "review_scope": {
+    "boundary_cases": "The example has exactly ten outcomes, each nonzero. Coordinate powers and the two-fifths effect weight are fixed exactly.",
+    "correspondence": {
+      "conclusion": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent.",
+      "correspondence": "The Hermitian products of the explicit vectors have all ten Fourier frequencies represented by their coordinate differences. Independence of these effects forces the scalar coefficients of any positive-semidefinite midpoint decomposition to be one. The unconjugated products have a missing Fourier frequency and admit an explicit nonzero vanishing combination.",
+      "definitions": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+      "hypotheses": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+      "reviewer": "site-review-77KOMX3DuDCwWQQffycJh-hJc__Qa52RgL_m1W1HaTs",
+      "scope": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
+      "source_statement": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent."
+    },
+    "dependencies": "Mathlib finite-dimensional linear algebra, complex outer products, finite sums, and where applicable roots of unity, Vandermonde matrices and positive semidefinite matrix lemmas.",
+    "domains": "The root is the explicit complex exponential in Equation D3. Each of the ten vectors is normalized by division by two and each effect is multiplied by two fifths. Extremality is the midpoint condition in the convex set of positive semidefinite identity-summing measurement families.",
+    "nonvacuity": "The vectors are explicit. Their first coordinate is one half, the norm is one and the resulting effects sum to the identity.",
+    "preparer": "site-publication-0e650ff8abe16738ed8f49ef56b720e97443adaa",
+    "reviewer": "site-review-77KOMX3DuDCwWQQffycJh-hJc__Qa52RgL_m1W1HaTs",
+    "source_sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
+    "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Barnik Bhaumik",
+      "Abhijith S",
+      "Anil Shaji",
+      "Debashis Saha"
+    ],
+    "locator": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
+    "path": "README.md",
+    "prior_credit": "Bhaumik, Abhijith, Shaji and Saha give Equation D3 and its claimed properties. Codex independently proves them using the ten Fourier frequencies and the rank-one positive-semidefinite summand argument.",
+    "revision": "0e650ff8abe16738ed8f49ef56b720e97443adaa",
+    "sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1"
+  },
+  "source_digest": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
+  "sources": {
+    "README.md": {
+      "sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators Matrix ComplexOrder\n\nabbrev FourMat := Matrix (Fin 4) (Fin 4) ℂ\n\ndef tenExponent (i : Fin 4) : ℕ := ![0, 1, 2, 5] i\n\nnoncomputable def tenRoot : ℂ := Complex.exp (2 * Real.pi * Complex.I / 10)\n\nnoncomputable def tenVector (a : Fin 10) (i : Fin 4) : ℂ :=\n  tenRoot ^ (a.val * tenExponent i) / 2\n\nnoncomputable def tenEffect (a : Fin 10) : FourMat :=\n  fun i j => (2 / 5 : ℂ) * tenVector a i * star (tenVector a j)\n\nnoncomputable def tenSymmetric (a : Fin 10) : FourMat :=\n  fun i j => (2 / 5 : ℂ) * tenVector a i * tenVector a j\n\ndef tenMeasurement (E : Fin 10 → FourMat) : Prop :=\n  (∀ a, (E a).PosSemidef) ∧ ∑ a, E a = 1\n\ndef tenExtremal (E : Fin 10 → FourMat) : Prop :=\n  ∀ A B : Fin 10 → FourMat, tenMeasurement A → tenMeasurement B →\n    (∀ a, A a + B a = (2 : ℂ) • E a) → A = E ∧ B = E\n\ndef wishpool_target_prop : Prop :=\n  (∀ a, ∑ i, Complex.normSq (tenVector a i) = 1) ∧\n  tenMeasurement tenEffect ∧ tenExtremal tenEffect ∧\n  ¬ LinearIndependent ℂ tenSymmetric\n",
+    "state": "preparing",
+    "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b"
+  },
+  "target_id": "proposition"
+}
