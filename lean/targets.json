@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-071919-9A28-TenOutcomeExtremalPOVMSymmetricDependence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "74c920be73fd87eeeed2179dcc8b37b944c4af5681a316ed561c4d2d74f66e8b",
+      "source": {
+        "revision": "0e650ff8abe16738ed8f49ef56b720e97443adaa",
+        "path": "README.md",
+        "sha256": "9c754e2f15c93fb6c7cf430246b72fd3a6ce75cd7fded31ee55d5c8e2ae698e1",
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Page 21, Appendix D, Equation D3 and the paragraph immediately following it",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha give Equation D3 and its claimed properties. Codex independently proves them using the ten Fourier frequencies and the rank-one positive-semidefinite summand argument."
+      },
+      "reading": {
+        "en": {
+          "statement": "The ten normalized vectors of Equation D3 with coordinate powers zero, one, two and five of the tenth root of unity yield rank-one POVM effects after weighting each by two fifths. This POVM is extremal, while the corresponding weighted symmetric outer products are not linearly independent.",
+          "title": "An extremal ten-outcome measurement with dependent symmetric outer products",
+          "value": "The original source gives a concrete example and states its properties. The independent Lean proof verifies the complete Fourier calculation, actual positive-semidefinite measurement normalization, the convex midpoint extremality condition and the symmetric-product dependence."
+        },
+        "zh": {
+          "statement": "式 D3 中由十次单位根的零次、一次、二次及五次幂构成的十个归一向量，其各自按五分之二加权的秩一效应形成极端 POVM，而相应加权对称外积线性相关。",
+          "title": "对称外积线性相关的十结果极端测量",
+          "value": "式 D3 中由十次单位根的零次、一次、二次及五次幂构成的十个归一向量，其各自按五分之二加权的秩一效应形成极端 POVM，而相应加权对称外积线性相关。"
+        }
+      }
+    }
+  }
 }
